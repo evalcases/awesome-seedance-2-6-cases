@@ -21,13 +21,25 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 </tr>
 </table>
 
-## Comparisons (1)
+## Comparisons (9)
 
 Seedance 2.6 side by side with other models. Each comparison also appears in the other models' repos.
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-cat-in-a-box-seedance-lineup-comparison"><img src="assets/thumbs/christmas-cat-in-a-box-seedance-lineup-comparison.jpg" width="200" alt="Woman and a Cat in a Gift Box at Christmas: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/christmas-cat-in-a-box-seedance-lineup-comparison.md">Woman and a Cat in a Gift Box at Christmas: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 177</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/man-facing-stone-monster-in-rain-seedance-lineup-comparison"><img src="assets/thumbs/man-facing-stone-monster-in-rain-seedance-lineup-comparison.jpg" width="200" alt="Man Facing a Stone Monster in the Rain: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/man-facing-stone-monster-in-rain-seedance-lineup-comparison.md">Man Facing a Stone Monster in the Rain: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 189</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormy-sea-reunion-seedance-lineup-comparison"><img src="assets/thumbs/stormy-sea-reunion-seedance-lineup-comparison.jpg" width="200" alt="Stormy Sea and a Reunion on the Shore: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/stormy-sea-reunion-seedance-lineup-comparison.md">Stormy Sea and a Reunion on the Shore: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 119</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-creature-in-mountain-meadow-seedance-lineup-comparison"><img src="assets/thumbs/woman-and-creature-in-mountain-meadow-seedance-lineup-comparison.jpg" width="200" alt="Woman and a Creature in a Mountain Meadow: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/woman-and-creature-in-mountain-meadow-seedance-lineup-comparison.md">Woman and a Creature in a Mountain Meadow: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 114</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison"><img src="assets/thumbs/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison.jpg" width="200" alt="Giant Woman Eating a Hot Dog at a Rooftop Picnic: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison.md">Giant Woman Eating a Hot Dog at a Rooftop Picnic: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 190</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/man-at-keyboard-in-meadow-seedance-lineup-comparison"><img src="assets/thumbs/man-at-keyboard-in-meadow-seedance-lineup-comparison.jpg" width="200" alt="Man at a Keyboard in a Meadow: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/man-at-keyboard-in-meadow-seedance-lineup-comparison.md">Man at a Keyboard in a Meadow: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 135</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pianist-and-snowy-figures-seedance-lineup-comparison"><img src="assets/thumbs/pianist-and-snowy-figures-seedance-lineup-comparison.jpg" width="200" alt="Pianist and Figures in the Snow: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/pianist-and-snowy-figures-seedance-lineup-comparison.md">Pianist and Figures in the Snow: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 36</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lighthouse-storm-coast-seedance-lineup-comparison"><img src="assets/thumbs/lighthouse-storm-coast-seedance-lineup-comparison.jpg" width="200" alt="Lighthouse and Stormy Coast: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/lighthouse-storm-coast-seedance-lineup-comparison.md">Lighthouse and Stormy Coast: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 36</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-market-letter-seedance-lineup-comparison"><img src="assets/thumbs/christmas-market-letter-seedance-lineup-comparison.jpg" width="200" alt="Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/christmas-market-letter-seedance-lineup-comparison.md">Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 13</td>
 </tr>
 </table>
 
