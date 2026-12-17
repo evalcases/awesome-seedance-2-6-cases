@@ -1,0 +1,40 @@
+<a href="https://www.evalcases.com/models/seedance-2-6"><img src="assets/banner.png" width="100%" alt="Seedance 2.6 examples &amp; prompts on EvalCases"></a>
+
+# Awesome Seedance 2.6 cases: examples & prompts
+
+> “the most powerful Seedance model yet” — [ByteDance Seed](https://x.com/capcutapp/status/2133170054439313533)
+
+The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+
+**Vendor:** ByteDance Seed  
+**Released:** 2026-12-15  
+**On EvalCases:** https://www.evalcases.com/models/seedance-2-6
+
+## Cases (4)
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-robot-kitchen-conversation-seedance-2-6"><img src="assets/thumbs/woman-and-robot-kitchen-conversation-seedance-2-6.jpg" width="200" alt="Woman Talks with a Humanoid Robot in a Kitchen"></a><br><a href="cases/woman-and-robot-kitchen-conversation-seedance-2-6.md">Woman Talks with a Humanoid Robot in a Kitchen</a> · 👍 131</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mythical-beasts-modern-chinese-cities-short-film"><img src="assets/thumbs/mythical-beasts-modern-chinese-cities-short-film.jpg" width="200" alt="Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities"></a><br><a href="cases/mythical-beasts-modern-chinese-cities-short-film.md">Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities</a> · 👍 129</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6"><img src="assets/thumbs/woman-in-suit-parking-garage-fight-long-take-seedance-2-6.jpg" width="200" alt="Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take"></a><br><a href="cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6.md">Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take</a> · 👍 65</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grumpy-rabbit-and-carrot-animation-seedance-2-6"><img src="assets/thumbs/grumpy-rabbit-and-carrot-animation-seedance-2-6.jpg" width="200" alt="Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird"></a><br><a href="cases/grumpy-rabbit-and-carrot-animation-seedance-2-6.md">Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird</a> · 👍 54</td>
+</tr>
+</table>
+
+## Comparisons (1)
+
+Seedance 2.6 side by side with other models. Each comparison also appears in the other models' repos.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison"><img src="assets/thumbs/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison.jpg" width="200" alt="Giant Woman Eating a Hot Dog at a Rooftop Picnic: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison.md">Giant Woman Eating a Hot Dog at a Rooftop Picnic: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 190</td>
+</tr>
+</table>
+
+## What gets in
+
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+
+## Credit and removal
+
+Prompts and outputs belong to their original authors; every file names the author and links the original post. If you are the author and want a case removed, [open an issue](https://github.com/evalcases/awesome-seedance-2-6-cases/issues/new).
