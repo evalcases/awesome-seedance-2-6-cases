@@ -15,13 +15,13 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-robot-kitchen-conversation-seedance-2-6"><img src="assets/thumbs/woman-and-robot-kitchen-conversation-seedance-2-6.jpg" width="200" alt="Woman Talks with a Humanoid Robot in a Kitchen"></a><br><a href="cases/woman-and-robot-kitchen-conversation-seedance-2-6.md">Woman Talks with a Humanoid Robot in a Kitchen</a> · 👍 131</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mythical-beasts-modern-chinese-cities-short-film"><img src="assets/thumbs/mythical-beasts-modern-chinese-cities-short-film.jpg" width="200" alt="Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities"></a><br><a href="cases/mythical-beasts-modern-chinese-cities-short-film.md">Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities</a> · 👍 129</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mythical-beasts-modern-chinese-cities-short-film"><img src="assets/thumbs/mythical-beasts-modern-chinese-cities-short-film.jpg" width="200" alt="Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities"></a><br><a href="cases/mythical-beasts-modern-chinese-cities-short-film.md">Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities</a> · 👍 138</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6"><img src="assets/thumbs/woman-in-suit-parking-garage-fight-long-take-seedance-2-6.jpg" width="200" alt="Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take"></a><br><a href="cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6.md">Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grumpy-rabbit-and-carrot-animation-seedance-2-6"><img src="assets/thumbs/grumpy-rabbit-and-carrot-animation-seedance-2-6.jpg" width="200" alt="Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird"></a><br><a href="cases/grumpy-rabbit-and-carrot-animation-seedance-2-6.md">Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird</a> · 👍 54</td>
 </tr>
 </table>
 
-## Comparisons (9)
+## Comparisons (10)
 
 Seedance 2.6 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -39,6 +39,7 @@ Seedance 2.6 side by side with other models. Each comparison also appears in the
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lighthouse-storm-coast-seedance-lineup-comparison"><img src="assets/thumbs/lighthouse-storm-coast-seedance-lineup-comparison.jpg" width="200" alt="Lighthouse and Stormy Coast: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/lighthouse-storm-coast-seedance-lineup-comparison.md">Lighthouse and Stormy Coast: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 36</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/headset-woman-control-room-spaceship-scenes"><img src="assets/thumbs/headset-woman-control-room-spaceship-scenes.jpg" width="200" alt="Headset Operator, Control Room and Spaceship Scenes Side by Side"></a><br><a href="comparisons/headset-woman-control-room-spaceship-scenes.md">Headset Operator, Control Room and Spaceship Scenes Side by Side</a> · 👍 27</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-market-letter-seedance-lineup-comparison"><img src="assets/thumbs/christmas-market-letter-seedance-lineup-comparison.jpg" width="200" alt="Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/christmas-market-letter-seedance-lineup-comparison.md">Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 13</td>
 </tr>
 </table>
