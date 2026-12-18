@@ -10,7 +10,7 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-12-15  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-6
 
-## Cases (5)
+## Cases (6)
 
 <table>
 <tr>
@@ -21,6 +21,7 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grumpy-rabbit-and-carrot-animation-seedance-2-6"><img src="assets/thumbs/grumpy-rabbit-and-carrot-animation-seedance-2-6.jpg" width="200" alt="Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird"></a><br><a href="cases/grumpy-rabbit-and-carrot-animation-seedance-2-6.md">Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gothic-hall-dragon-dark-fantasy-preview-seedance-2-6"><img src="assets/thumbs/gothic-hall-dragon-dark-fantasy-preview-seedance-2-6.jpg" width="200" alt="Gothic Hall, Dragon Claw and Red-Winged Figure: Seedance 2.6 Preview"></a><br><a href="cases/gothic-hall-dragon-dark-fantasy-preview-seedance-2-6.md">Gothic Hall, Dragon Claw and Red-Winged Figure: Seedance 2.6 Preview</a> · 👍 9</td>
 </tr>
 </table>
 
