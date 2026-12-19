@@ -9,7 +9,7 @@ A widescreen scene on a tropical beach where giant furry creatures run and tumbl
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@GLOBALCENTER14](https://x.com/GLOBALCENTER14) |
-| Original post | 4k views · 67 likes · 5 reposts · 16 bookmarks · 5 replies (as of 2026-12-18) |
+| Original post | 4.2k views · 68 likes · 6 reposts · 16 bookmarks · 6 replies (as of 2026-12-19) |
 
 ## Output
 

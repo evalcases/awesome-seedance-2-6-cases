@@ -9,7 +9,7 @@ A three-panel side-by-side of the Seedance lineup built from Dreamina's early re
 | Models | [Seedance 2.6](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [Seedance 2.0](https://github.com/evalcases/awesome-seedance-2-0-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@garlotic](https://x.com/garlotic) |
-| Original post | 47k views · 186 likes · 4 reposts · 0 bookmarks · 5 replies (as of 2026-12-18) |
+| Original post | 48k views · 188 likes · 4 reposts · 0 bookmarks · 5 replies (as of 2026-12-19) |
 
 ## Side-by-side output
 
