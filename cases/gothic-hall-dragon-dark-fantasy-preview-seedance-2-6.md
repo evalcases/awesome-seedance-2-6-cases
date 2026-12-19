@@ -9,7 +9,7 @@ A dark fantasy preview of Seedance 2.6: a cloaked figure in a candlelit gothic h
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@KaiteeShiks](https://x.com/KaiteeShiks) |
-| Original post | 5.8k views · 9 likes · 6 reposts · 8 bookmarks · 0 replies (as of 2026-12-18) |
+| Original post | 37k views · 155 likes · 35 reposts · 8 bookmarks · 2 replies (as of 2026-12-19) |
 
 ## Output
 
