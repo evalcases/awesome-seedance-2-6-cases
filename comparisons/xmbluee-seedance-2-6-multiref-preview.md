@@ -13,7 +13,7 @@ Three-panel Dreamina comparison of Seedance 2.6, Seedance 2.5, and Seedance 2.0 
 
 ## Side-by-side output
 
-[![Noir Piano Room Thriller Three-Way Lineup Comparison — watch on EvalCases](https://files.evalcases.com/cases/xmbluee-seedance-2-6-multiref-preview/x-poster-eca55fe6c849.jpg)](https://www.evalcases.com/cases/xmbluee-seedance-2-6-multiref-preview)
+[![Noir Piano Room Thriller Three-Way Lineup Comparison — watch on EvalCases](https://files.evalcases.com/cases/xmbluee-seedance-2-6-multiref-preview/poster-bfae23cf0fad.jpg)](https://www.evalcases.com/cases/xmbluee-seedance-2-6-multiref-preview)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/xmbluee-seedance-2-6-multiref-preview)
 
