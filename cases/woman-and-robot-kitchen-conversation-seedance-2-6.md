@@ -9,7 +9,7 @@ A kitchen scene in which a woman in a black top talks and gestures across the ta
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@xenacinema](https://x.com/xenacinema) |
-| Original post | 15k views · 257 likes · 29 reposts · 160 bookmarks · 13 replies (as of 2026-12-20) |
+| Original post | 15k views · 257 likes · 29 reposts · 160 bookmarks · 13 replies (as of 2026-12-21) |
 
 ## Output
 

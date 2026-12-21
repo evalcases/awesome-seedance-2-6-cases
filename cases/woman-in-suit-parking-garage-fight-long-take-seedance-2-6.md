@@ -9,7 +9,7 @@ A 25-second continuous long take in a dim underground parking garage: a woman in
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@rovvmut_](https://x.com/rovvmut_) |
-| Original post | 5.1k views · 76 likes · 4 reposts · 16 bookmarks · 24 replies (as of 2026-12-20) |
+| Original post | 5.2k views · 76 likes · 4 reposts · 16 bookmarks · 24 replies (as of 2026-12-21) |
 
 ## Prompt
 
