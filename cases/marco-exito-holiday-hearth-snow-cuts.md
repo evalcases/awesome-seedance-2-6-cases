@@ -9,7 +9,7 @@ A 30-second atmospheric winter vignette made with Seedance 2.6 in CapCut, blendi
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@Marco_Exito](https://x.com/Marco_Exito) |
-| Original post | 19k views · 99 likes · 21 reposts · 84 bookmarks · 12 replies (as of 2026-12-20) |
+| Original post | 19k views · 97 likes · 20 reposts · 82 bookmarks · 12 replies (as of 2026-12-21) |
 
 ## Output
 
