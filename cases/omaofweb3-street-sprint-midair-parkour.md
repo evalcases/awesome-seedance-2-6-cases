@@ -9,7 +9,7 @@ A 48-second Seedance 2.6 dark-fantasy action sequence tracking a cloaked warrior
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Omaofweb3](https://x.com/Omaofweb3) |
-| Original post | 27k views · 273 likes · 81 reposts · 19 bookmarks · 113 replies (as of 2026-12-20) |
+| Original post | 27k views · 280 likes · 81 reposts · 19 bookmarks · 113 replies (as of 2026-12-21) |
 
 ## Output
 
