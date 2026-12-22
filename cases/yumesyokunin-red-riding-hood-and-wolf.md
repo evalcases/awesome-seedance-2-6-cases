@@ -9,7 +9,7 @@ A 30-second 2D anime fairy-tale short generated with Seedance 2.6 on CapCut feat
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@yumesyokunin](https://x.com/yumesyokunin) |
-| Original post | 2.2k views · 95 likes · 13 reposts · 7 bookmarks · 2 replies (as of 2026-12-21) |
+| Original post | 2.2k views · 99 likes · 14 reposts · 9 bookmarks · 2 replies (as of 2026-12-22) |
 
 ## Output
 

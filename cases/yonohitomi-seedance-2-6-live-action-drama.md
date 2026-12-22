@@ -9,7 +9,7 @@ A live-action-style fantasy drama sequence created with Seedance 2.6 on CapCut d
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Yonohitomi](https://x.com/Yonohitomi) |
-| Original post | 2.5k views · 64 likes · 5 reposts · 26 bookmarks · 0 replies (as of 2026-12-21) |
+| Original post | 2.6k views · 65 likes · 5 reposts · 27 bookmarks · 0 replies (as of 2026-12-22) |
 
 ## Output
 

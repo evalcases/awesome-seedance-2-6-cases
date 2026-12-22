@@ -9,7 +9,7 @@ A 2-minute four-scene anime Christmas drama created with Seedance 2.6 on CapCut,
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@luche_whitewing](https://x.com/luche_whitewing) |
-| Original post | 7.9k views · 118 likes · 39 reposts · 7 bookmarks · 32 replies (as of 2026-12-21) |
+| Original post | 12k views · 122 likes · 43 reposts · 7 bookmarks · 33 replies (as of 2026-12-22) |
 
 ## Output
 
