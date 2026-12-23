@@ -10,7 +10,7 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-12-16  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-6
 
-## Cases (22)
+## Cases (24)
 
 <table>
 <tr>
@@ -22,28 +22,30 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-robot-kitchen-conversation-seedance-2-6"><img src="assets/thumbs/woman-and-robot-kitchen-conversation-seedance-2-6.jpg" width="200" alt="Woman Talks with a Humanoid Robot in a Kitchen"></a><br><a href="cases/woman-and-robot-kitchen-conversation-seedance-2-6.md">Woman Talks with a Humanoid Robot in a Kitchen</a> · 👍 257</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kodavid-seedance-2-6-cinematic-preview"><img src="assets/thumbs/kodavid-seedance-2-6-cinematic-preview.jpg" width="200" alt="Battle-Scarred Medieval Knight Cinematic Sequence"></a><br><a href="cases/kodavid-seedance-2-6-cinematic-preview.md">Battle-Scarred Medieval Knight Cinematic Sequence</a> · 👍 309</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ff5-levitate-anime-scene-test-seedance-2-6"><img src="assets/thumbs/ff5-levitate-anime-scene-test-seedance-2-6.jpg" width="200" alt="Final Fantasy V Levitate Anime Scene Test"></a><br><a href="cases/ff5-levitate-anime-scene-test-seedance-2-6.md">Final Fantasy V Levitate Anime Scene Test</a> · 👍 239</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/camping-monster-oreo-comedy-seedance-2-6"><img src="assets/thumbs/camping-monster-oreo-comedy-seedance-2-6.jpg" width="200" alt="Camping Monster Won Over by OREO Cookies"></a><br><a href="cases/camping-monster-oreo-comedy-seedance-2-6.md">Camping Monster Won Over by OREO Cookies</a> · 👍 382</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xiaohu-jet-li-filmography-short-film"><img src="assets/thumbs/xiaohu-jet-li-filmography-short-film.jpg" width="200" alt="Jet Li Multi-Era Filmography Meta Martial Arts Short"></a><br><a href="cases/xiaohu-jet-li-filmography-short-film.md">Jet Li Multi-Era Filmography Meta Martial Arts Short</a> · 👍 197</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/omaofweb3-street-sprint-midair-parkour"><img src="assets/thumbs/omaofweb3-street-sprint-midair-parkour.jpg" width="200" alt="Gothic City Sprint Against a Colossal Stone Golem"></a><br><a href="cases/omaofweb3-street-sprint-midair-parkour.md">Gothic City Sprint Against a Colossal Stone Golem</a> · 👍 279</td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/marco-exito-holiday-hearth-snow-cuts"><img src="assets/thumbs/marco-exito-holiday-hearth-snow-cuts.jpg" width="200" alt="Warm Hearth &amp; Snowy Cabin Holiday Atmosphere"></a><br><a href="cases/marco-exito-holiday-hearth-snow-cuts.md">Warm Hearth &amp; Snowy Cabin Holiday Atmosphere</a> · 👍 98</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mythical-beasts-modern-chinese-cities-short-film"><img src="assets/thumbs/mythical-beasts-modern-chinese-cities-short-film.jpg" width="200" alt="Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities"></a><br><a href="cases/mythical-beasts-modern-chinese-cities-short-film.md">Mythical Beasts and Ancient Legends Brought into Modern Chinese Cities</a> · 👍 150</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gothic-hall-dragon-dark-fantasy-preview-seedance-2-6"><img src="assets/thumbs/gothic-hall-dragon-dark-fantasy-preview-seedance-2-6.jpg" width="200" alt="Gothic Hall, Dragon Claw and Red-Winged Figure: Seedance 2.6 Preview"></a><br><a href="cases/gothic-hall-dragon-dark-fantasy-preview-seedance-2-6.md">Gothic Hall, Dragon Claw and Red-Winged Figure: Seedance 2.6 Preview</a> · 👍 185</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/glider-story-cinematic-seedance-2-6"><img src="assets/thumbs/glider-story-cinematic-seedance-2-6.jpg" width="200" alt="Cinematic Story Clip with a Glider over a City"></a><br><a href="cases/glider-story-cinematic-seedance-2-6.md">Cinematic Story Clip with a Glider over a City</a> · 👍 143</td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cinematic-injection-transformation-clip"><img src="assets/thumbs/cinematic-injection-transformation-clip.jpg" width="200" alt="Cinematic Injection Transformation Clip"></a><br><a href="cases/cinematic-injection-transformation-clip.md">Cinematic Injection Transformation Clip</a> · 👍 74</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/luche-whitewing-shizuku-christmas-story"><img src="assets/thumbs/luche-whitewing-shizuku-christmas-story.jpg" width="200" alt="Shizuku and the Star of Returning Home (2-Minute Anime Short)"></a><br><a href="cases/luche-whitewing-shizuku-christmas-story.md">Shizuku and the Star of Returning Home (2-Minute Anime Short)</a> · 👍 122</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yonohitomi-seedance-2-6-live-action-drama"><img src="assets/thumbs/yonohitomi-seedance-2-6-live-action-drama.jpg" width="200" alt="Snowy Forest Fantasy Rescue Live-Action Drama"></a><br><a href="cases/yonohitomi-seedance-2-6-live-action-drama.md">Snowy Forest Fantasy Rescue Live-Action Drama</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yumesyokunin-red-riding-hood-and-wolf"><img src="assets/thumbs/yumesyokunin-red-riding-hood-and-wolf.jpg" width="200" alt="Little Red Riding Hood and the Giant White Wolf"></a><br><a href="cases/yumesyokunin-red-riding-hood-and-wolf.md">Little Red Riding Hood and the Giant White Wolf</a> · 👍 99</td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6"><img src="assets/thumbs/woman-in-suit-parking-garage-fight-long-take-seedance-2-6.jpg" width="200" alt="Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take"></a><br><a href="cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6.md">Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take</a> · 👍 76</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/elcopymaster-seedance-2-6-fight-jump"><img src="assets/thumbs/elcopymaster-seedance-2-6-fight-jump.jpg" width="200" alt="Ocean Leviathan &amp; Stormy Sea Rescue Cinematic"></a><br><a href="cases/elcopymaster-seedance-2-6-fight-jump.md">Ocean Leviathan &amp; Stormy Sea Rescue Cinematic</a> · 👍 52</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/giant-creatures-on-a-tropical-beach-seedance-2-6"><img src="assets/thumbs/giant-creatures-on-a-tropical-beach-seedance-2-6.jpg" width="200" alt="Giant Furry Creatures and Small Animals on a Tropical Beach"></a><br><a href="cases/giant-creatures-on-a-tropical-beach-seedance-2-6.md">Giant Furry Creatures and Small Animals on a Tropical Beach</a> · 👍 69</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rainy-morning-in-new-york-home-video-seedance-2-6"><img src="assets/thumbs/rainy-morning-in-new-york-home-video-seedance-2-6.jpg" width="200" alt="Rainy Morning in New York Home-Video Style Clip"></a><br><a href="cases/rainy-morning-in-new-york-home-video-seedance-2-6.md">Rainy Morning in New York Home-Video Style Clip</a> · 👍 101</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/giant-creatures-on-a-tropical-beach-seedance-2-6"><img src="assets/thumbs/giant-creatures-on-a-tropical-beach-seedance-2-6.jpg" width="200" alt="Giant Furry Creatures and Small Animals on a Tropical Beach"></a><br><a href="cases/giant-creatures-on-a-tropical-beach-seedance-2-6.md">Giant Furry Creatures and Small Animals on a Tropical Beach</a> · 👍 69</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rainy-morning-in-new-york-home-video-seedance-2-6"><img src="assets/thumbs/rainy-morning-in-new-york-home-video-seedance-2-6.jpg" width="200" alt="Rainy Morning in New York Home-Video Style Clip"></a><br><a href="cases/rainy-morning-in-new-york-home-video-seedance-2-6.md">Rainy Morning in New York Home-Video Style Clip</a> · 👍 101</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grumpy-rabbit-and-carrot-animation-seedance-2-6"><img src="assets/thumbs/grumpy-rabbit-and-carrot-animation-seedance-2-6.jpg" width="200" alt="Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird"></a><br><a href="cases/grumpy-rabbit-and-carrot-animation-seedance-2-6.md">Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cat-catches-fish-for-fishing-girl-seedance-2-6"><img src="assets/thumbs/cat-catches-fish-for-fishing-girl-seedance-2-6.jpg" width="200" alt="Cat Catches a Fish for a Girl Fishing by a River"></a><br><a href="cases/cat-catches-fish-for-fishing-girl-seedance-2-6.md">Cat Catches a Fish for a Girl Fishing by a River</a> · 👍 7</td>
 </tr>
