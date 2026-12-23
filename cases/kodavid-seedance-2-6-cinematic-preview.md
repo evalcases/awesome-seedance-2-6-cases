@@ -9,7 +9,7 @@ A 45-second cinematic live-action-style medieval combat preview generated with S
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@kodavid](https://x.com/kodavid) |
-| Original post | 27k views · 309 likes · 23 reposts · 88 bookmarks · 68 replies (as of 2026-12-22) |
+| Original post | 28k views · 310 likes · 23 reposts · 88 bookmarks · 68 replies (as of 2026-12-23) |
 
 ## Output
 
