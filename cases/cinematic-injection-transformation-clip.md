@@ -9,7 +9,7 @@ A live-action style sci-fi video clip depicting a dramatic physical transformati
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Naiknelofar788](https://x.com/Naiknelofar788) |
-| Original post | 6k views · 115 likes · 6 reposts · 44 bookmarks · 24 replies (as of 2026-12-24) |
+| Original post | 6.4k views · 118 likes · 6 reposts · 44 bookmarks · 27 replies (as of 2026-12-24) |
 
 ## Output
 
