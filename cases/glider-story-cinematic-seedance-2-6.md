@@ -9,7 +9,7 @@ A cinematic clip showing a city skyline under storm clouds, a masked hero in a b
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Diesol](https://x.com/Diesol) |
-| Original post | 5.7k views · 143 likes · 4 reposts · 14 bookmarks · 5 replies (as of 2026-12-23) |
+| Original post | 7.7k views · 172 likes · 7 reposts · 17 bookmarks · 13 replies (as of 2026-12-24) |
 
 ## Output
 
