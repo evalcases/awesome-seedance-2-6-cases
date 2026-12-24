@@ -10,7 +10,7 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-12-16  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-6
 
-## Cases (26)
+## Cases (27)
 
 <table>
 <tr>
@@ -51,6 +51,7 @@ The best real-world Seedance 2.6 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grumpy-rabbit-and-carrot-animation-seedance-2-6"><img src="assets/thumbs/grumpy-rabbit-and-carrot-animation-seedance-2-6.jpg" width="200" alt="Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird"></a><br><a href="cases/grumpy-rabbit-and-carrot-animation-seedance-2-6.md">Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cinematic-ai-film-single-prompt-seedance-2-6"><img src="assets/thumbs/cinematic-ai-film-single-prompt-seedance-2-6.jpg" width="200" alt="A Cinematic AI Film Made from a Single Prompt"></a><br><a href="cases/cinematic-ai-film-single-prompt-seedance-2-6.md">A Cinematic AI Film Made from a Single Prompt</a> · 👍 57</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cat-catches-fish-for-fishing-girl-seedance-2-6"><img src="assets/thumbs/cat-catches-fish-for-fishing-girl-seedance-2-6.jpg" width="200" alt="Cat Catches a Fish for a Girl Fishing by a River"></a><br><a href="cases/cat-catches-fish-for-fishing-girl-seedance-2-6.md">Cat Catches a Fish for a Girl Fishing by a River</a> · 👍 30</td>
 </tr>
 </table>
