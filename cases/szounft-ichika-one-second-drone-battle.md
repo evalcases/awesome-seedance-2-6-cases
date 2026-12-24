@@ -9,7 +9,7 @@ A 55-second looping CG action film generated with Seedance 2.6 from a single cha
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@szounft](https://x.com/szounft) |
-| Original post | 58k views · 653 likes · 4 reposts · 3 bookmarks · 0 replies (as of 2026-12-23) |
+| Original post | 58k views · 654 likes · 4 reposts · 3 bookmarks · 0 replies (as of 2026-12-24) |
 
 ## Output
 
