@@ -9,7 +9,7 @@ A 3D animated short of a grumpy grey rabbit eating a carrot, reacting angrily, a
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@fAIkout](https://x.com/fAIkout) |
-| Original post | 2.8k views · 56 likes · 1 reposts · 9 bookmarks · 9 replies (as of 2026-12-23) |
+| Original post | 2.8k views · 56 likes · 1 reposts · 9 bookmarks · 9 replies (as of 2026-12-24) |
 
 ## Output
 

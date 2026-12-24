@@ -9,7 +9,7 @@ A three-panel side-by-side comparing Seedance 2.6 across the lineup using Dreami
 | Models | [Seedance 2.6](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [Seedance 2.0](https://github.com/evalcases/awesome-seedance-2-0-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@AIStackLabX](https://x.com/AIStackLabX) |
-| Original post | 52k views · 261 likes · 64 reposts · 189 bookmarks · 11 replies (as of 2026-12-23) |
+| Original post | 52k views · 258 likes · 64 reposts · 185 bookmarks · 11 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 
