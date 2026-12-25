@@ -9,7 +9,7 @@ A vertical realistic video: a girl in an orange rain jacket fishes on a rocky hi
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@federicountry](https://x.com/federicountry) |
-| Original post | 67k views · 46 likes · 4 reposts · 11 bookmarks · 3 replies (as of 2026-12-25) |
+| Original post | 70k views · 48 likes · 4 reposts · 12 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Prompt
 
