@@ -9,7 +9,7 @@ Three-panel Dreamina comparison of Seedance 2.6, Seedance 2.5, and Seedance 2.0 
 | Models | [Seedance 2.6](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [Seedance 2.0](https://github.com/evalcases/awesome-seedance-2-0-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 8.6k views · 121 likes · 24 reposts · 54 bookmarks · 0 replies (as of 2026-12-24) |
+| Original post | 8.6k views · 121 likes · 23 reposts · 55 bookmarks · 0 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 
