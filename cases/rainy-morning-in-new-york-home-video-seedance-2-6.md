@@ -9,7 +9,7 @@ A realistic home-video style clip of a rainy morning in New York: a woman wakes 
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@codewithhajra](https://x.com/codewithhajra) |
-| Original post | 17k views · 182 likes · 8 reposts · 2 bookmarks · 59 replies (as of 2026-12-24) |
+| Original post | 18k views · 193 likes · 9 reposts · 2 bookmarks · 65 replies (as of 2026-12-25) |
 
 ## Output
 
