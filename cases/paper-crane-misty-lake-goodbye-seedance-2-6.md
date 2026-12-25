@@ -9,7 +9,7 @@ A 60-second animated short about a paper crane, a misty lake and one last goodby
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AI_with_Antonio](https://x.com/AI_with_Antonio) |
-| Original post | 7.6k views · 18 likes · 2 reposts · 0 bookmarks · 15 replies (as of 2026-12-24) |
+| Original post | 34k views · 322 likes · 3 reposts · 5 bookmarks · 58 replies (as of 2026-12-25) |
 
 ## Output
 

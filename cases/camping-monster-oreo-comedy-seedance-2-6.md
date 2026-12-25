@@ -9,7 +9,7 @@ A humorous realistic camping short video where a scary forest monster turns out 
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@AmControo](https://x.com/AmControo) |
-| Original post | 32k views · 388 likes · 89 reposts · 4 bookmarks · 35 replies (as of 2026-12-24) |
+| Original post | 33k views · 385 likes · 89 reposts · 4 bookmarks · 35 replies (as of 2026-12-25) |
 
 ## Output
 

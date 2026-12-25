@@ -9,7 +9,7 @@ An anime-style Final Fantasy V Levitate parody video generated with Seedance 2.6
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@leather_heropin](https://x.com/leather_heropin) |
-| Original post | 72k views · 701 likes · 79 reposts · 270 bookmarks · 13 replies (as of 2026-12-24) |
+| Original post | 75k views · 733 likes · 83 reposts · 282 bookmarks · 14 replies (as of 2026-12-25) |
 
 ## Output
 
