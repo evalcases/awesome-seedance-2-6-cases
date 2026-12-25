@@ -9,7 +9,7 @@ A creature moves across a snowy forest clearing in a Seedance 2.6 video transfor
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Naiknelofar788](https://x.com/Naiknelofar788) |
-| Original post | 7.9k views · 155 likes · 12 reposts · 71 bookmarks · 21 replies (as of 2026-12-24) |
+| Original post | 7.9k views · 155 likes · 12 reposts · 71 bookmarks · 21 replies (as of 2026-12-25) |
 
 ## Output
 
