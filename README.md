@@ -19,7 +19,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take** — Seedance 2.6 · video-action · [View & copy prompt](https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6)
 - **[Full prompt included] Cat Catches a Fish for a Girl Fishing by a River** — Seedance 2.6 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/cat-catches-fish-for-fishing-girl-seedance-2-6)
 
-## Cases (42)
+## Cases (43)
 
 <table>
 <tr>
@@ -77,12 +77,13 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/giant-creatures-on-a-tropical-beach-seedance-2-6"><img src="assets/thumbs/giant-creatures-on-a-tropical-beach-seedance-2-6.jpg" width="200" alt="Giant Furry Creatures and Small Animals on a Tropical Beach"></a><br><a href="cases/giant-creatures-on-a-tropical-beach-seedance-2-6.md">Giant Furry Creatures and Small Animals on a Tropical Beach</a> · 👍 69</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/physical-ai-robot-showcase-concept-video"><img src="assets/thumbs/physical-ai-robot-showcase-concept-video.jpg" width="200" alt="Physical AI Robot Showcase Architectural Concept Video"></a><br><a href="cases/physical-ai-robot-showcase-concept-video.md">Physical AI Robot Showcase Architectural Concept Video</a> · 👍 69</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grumpy-rabbit-and-carrot-animation-seedance-2-6"><img src="assets/thumbs/grumpy-rabbit-and-carrot-animation-seedance-2-6.jpg" width="200" alt="Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird"></a><br><a href="cases/grumpy-rabbit-and-carrot-animation-seedance-2-6.md">Grumpy Rabbit Eats a Carrot and Gets Angry at a Bird</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cat-catches-fish-for-fishing-girl-seedance-2-6"><img src="assets/thumbs/cat-catches-fish-for-fishing-girl-seedance-2-6.jpg" width="200" alt="Cat Catches a Fish for a Girl Fishing by a River"></a><br><a href="cases/cat-catches-fish-for-fishing-girl-seedance-2-6.md">Cat Catches a Fish for a Girl Fishing by a River</a> · 👍 48<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cheetah-at-butcher-shop-seedance-2-6"><img src="assets/thumbs/cheetah-at-butcher-shop-seedance-2-6.jpg" width="200" alt="Cheetah Waits Outside a Butcher Shop"></a><br><a href="cases/cheetah-at-butcher-shop-seedance-2-6.md">Cheetah Waits Outside a Butcher Shop</a> · 👍 22</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cybertruck-strapped-upside-down-seedance-2-6"><img src="assets/thumbs/cybertruck-strapped-upside-down-seedance-2-6.jpg" width="200" alt="Cybertruck Strapped Upside Down on a Hatchback"></a><br><a href="cases/cybertruck-strapped-upside-down-seedance-2-6.md">Cybertruck Strapped Upside Down on a Hatchback</a> · 👍 20</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cybertruck-strapped-upside-down-seedance-2-6"><img src="assets/thumbs/cybertruck-strapped-upside-down-seedance-2-6.jpg" width="200" alt="Cybertruck Strapped Upside Down on a Hatchback"></a><br><a href="cases/cybertruck-strapped-upside-down-seedance-2-6.md">Cybertruck Strapped Upside Down on a Hatchback</a> · 👍 20</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stone-magician-stage-seedance-2-6"><img src="assets/thumbs/stone-magician-stage-seedance-2-6.jpg" width="200" alt="Magician Turns a Woman to Stone on Stage"></a><br><a href="cases/stone-magician-stage-seedance-2-6.md">Magician Turns a Woman to Stone on Stage</a> · 👍 15</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rail-board-over-freeway-seedance-2-6"><img src="assets/thumbs/rail-board-over-freeway-seedance-2-6.jpg" width="200" alt="Man Rides a Rail Board over a Packed Freeway"></a><br><a href="cases/rail-board-over-freeway-seedance-2-6.md">Man Rides a Rail Board over a Packed Freeway</a> · 👍 14</td>
 </tr>
