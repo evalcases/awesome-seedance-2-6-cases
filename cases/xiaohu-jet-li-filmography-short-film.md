@@ -9,7 +9,7 @@ An official Seedance 2.6 short film directed by Jet Li that brings together mult
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xiaohu](https://x.com/xiaohu) |
-| Original post | 46k views · 196 likes · 20 reposts · 68 bookmarks · 26 replies (as of 2026-12-25) |
+| Original post | 46k views · 196 likes · 20 reposts · 68 bookmarks · 26 replies (as of 2026-12-26) |
 
 ## Output
 

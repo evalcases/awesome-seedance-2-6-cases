@@ -9,7 +9,7 @@ Top-and-bottom 30-second head-to-head comparison of Seedance 2.6 and Kling 4.5 P
 | Models | [Seedance 2.6](../README.md) vs [Kling 4.5 Preview](https://github.com/evalcases/awesome-kling-4-5-preview-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@double_burger_2](https://x.com/double_burger_2) |
-| Original post | 5.4k views · 33 likes · 2 reposts · 5 bookmarks · 15 replies (as of 2026-12-25) |
+| Original post | 5.4k views · 33 likes · 2 reposts · 5 bookmarks · 15 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 
