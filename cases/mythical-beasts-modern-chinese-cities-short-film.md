@@ -9,7 +9,7 @@ A roughly three-minute short film directed by Xu Hongyu, made with Seedance 2.6,
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@hckinz](https://x.com/hckinz) |
-| Original post | 28k views · 152 likes · 17 reposts · 54 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 28k views · 153 likes · 17 reposts · 54 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 
