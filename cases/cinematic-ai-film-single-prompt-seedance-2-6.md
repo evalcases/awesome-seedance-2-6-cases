@@ -9,7 +9,7 @@ A cinematic AI film with overturned cars, a flooded city and glowing action scen
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@MochiAI_](https://x.com/MochiAI_) |
-| Original post | 20k views · 292 likes · 40 reposts · 115 bookmarks · 36 replies (as of 2026-12-26) |
+| Original post | 20k views · 293 likes · 40 reposts · 117 bookmarks · 36 replies (as of 2026-12-27) |
 
 ## Output
 
