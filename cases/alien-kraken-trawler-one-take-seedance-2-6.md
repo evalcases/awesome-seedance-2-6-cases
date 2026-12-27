@@ -9,7 +9,7 @@ A 30-second continuous live-action take of an alien kraken attacking a fishing t
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@aymducking](https://x.com/aymducking) |
-| Original post | 31k views · 250 likes · 7 reposts · 91 bookmarks · 39 replies (as of 2026-12-26) |
+| Original post | 39k views · 347 likes · 8 reposts · 85 bookmarks · 39 replies (as of 2026-12-27) |
 
 ## Prompt
 
