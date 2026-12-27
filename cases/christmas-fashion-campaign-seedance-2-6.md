@@ -9,7 +9,7 @@ A Christmas fashion campaign video, from outfit design to the final music video,
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Just_sharon7](https://x.com/Just_sharon7) |
-| Original post | 23k views · 192 likes · 16 reposts · 5 bookmarks · 50 replies (as of 2026-12-26) |
+| Original post | 58k views · 380 likes · 16 reposts · 5 bookmarks · 53 replies (as of 2026-12-26) |
 
 ## Output
 
