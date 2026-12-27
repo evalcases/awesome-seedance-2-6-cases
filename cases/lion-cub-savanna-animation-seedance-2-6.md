@@ -9,7 +9,7 @@ An animated short made with Seedance 2.6: a lion cub peeks out of its den, runs 
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@wiliam_web3](https://x.com/wiliam_web3) |
-| Original post | 737k views · 8.7k likes · 961 reposts · 2.9k bookmarks · 55 replies (as of 2026-12-26) |
+| Original post | 841k views · 9.9k likes · 1.1k reposts · 3.2k bookmarks · 62 replies (as of 2026-12-27) |
 
 ## Output
 
