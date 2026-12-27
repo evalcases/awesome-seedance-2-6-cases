@@ -9,7 +9,7 @@ A fisheye door-camera comedy shows two kittens in Santa and elf costumes deliver
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Strength04_X](https://x.com/Strength04_X) |
-| Original post | 12k views · 165 likes · 38 reposts · 24 bookmarks · 45 replies (as of 2026-12-27) |
+| Original post | 13k views · 165 likes · 40 reposts · 24 bookmarks · 45 replies (as of 2026-12-27) |
 
 ## Prompt
 
