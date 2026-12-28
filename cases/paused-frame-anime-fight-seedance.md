@@ -9,7 +9,7 @@ An anime fight scene made with Seedance 2.6 in Dreamina Canvas, chosen because p
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@tec_aryan](https://x.com/tec_aryan) |
-| Original post | 4.5k views · 48 likes · 6 reposts · 43 bookmarks · 2 replies (as of 2026-12-27) |
+| Original post | 60k views · 177 likes · 35 reposts · 103 bookmarks · 4 replies (as of 2026-12-28) |
 
 ## Output
 
