@@ -9,7 +9,7 @@ A New Year's Eve scene of Chumi and Boko gathered around a kotatsu with family, 
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@nere_inko_life](https://x.com/nere_inko_life) |
-| Original post | 3.7k views · 261 likes · 45 reposts · 25 bookmarks · 11 replies (as of 2026-12-27) |
+| Original post | 5.5k views · 385 likes · 55 reposts · 39 bookmarks · 20 replies (as of 2026-12-28) |
 
 ## Output
 
