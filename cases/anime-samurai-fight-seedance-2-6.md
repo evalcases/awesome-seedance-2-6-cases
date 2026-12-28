@@ -9,7 +9,7 @@ An anime-style samurai fight film with hand-to-hand combat and supernatural ener
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@manishkumar_dev](https://x.com/manishkumar_dev) |
-| Original post | 53k views · 298 likes · 6 reposts · 62 bookmarks · 28 replies (as of 2026-12-27) |
+| Original post | 54k views · 296 likes · 6 reposts · 62 bookmarks · 29 replies (as of 2026-12-28) |
 
 ## Output
 

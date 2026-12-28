@@ -9,7 +9,7 @@ Side-by-side Dreamina lineup comparison of Seedance 2.6, Seedance 2.5, and Seeda
 | Models | [Seedance 2.6](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [Seedance 2.0](https://github.com/evalcases/awesome-seedance-2-0-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Ciri_ai](https://x.com/Ciri_ai) |
-| Original post | 52k views · 499 likes · 14 reposts · 115 bookmarks · 8 replies (as of 2026-12-27) |
+| Original post | 52k views · 498 likes · 14 reposts · 114 bookmarks · 8 replies (as of 2026-12-28) |
 
 ## Side-by-side output
 
