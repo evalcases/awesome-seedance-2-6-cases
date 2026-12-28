@@ -9,7 +9,7 @@ A snowy Christmas Eve scene in 1944 shows a helmeted soldier aiming from a vehic
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
-| Original post | 6.3k views · 93 likes · 7 reposts · 28 bookmarks · 7 replies (as of 2026-12-27) |
+| Original post | 6.4k views · 93 likes · 8 reposts · 27 bookmarks · 7 replies (as of 2026-12-28) |
 
 ## Output
 
