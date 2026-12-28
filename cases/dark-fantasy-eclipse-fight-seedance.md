@@ -9,7 +9,7 @@ A fiery warrior fights an ethereal white-haired girl under a massive solar eclip
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@iamchucky](https://x.com/iamchucky) |
-| Original post | 8.5k views · 102 likes · 0 reposts · 2 bookmarks · 28 replies (as of 2026-12-27) |
+| Original post | 8.6k views · 142 likes · 0 reposts · 3 bookmarks · 73 replies (as of 2026-12-28) |
 
 ## Output
 
