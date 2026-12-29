@@ -9,7 +9,7 @@ The first clip of a fan project generated with Seedance 2.6: an anime scene insp
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Minita_Kurobot](https://x.com/Minita_Kurobot) |
-| Original post | 89k views · 4.6k likes · 405 reposts · 2.2k bookmarks · 51 replies (as of 2026-12-28) |
+| Original post | 93k views · 4.7k likes · 412 reposts · 2.2k bookmarks · 52 replies (as of 2026-12-29) |
 
 ## Output
 
