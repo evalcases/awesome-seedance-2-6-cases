@@ -9,7 +9,7 @@ A Christmas parody animation shows Santa in a Real Madrid kit with Haaland and O
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@ThinkIAStudio](https://x.com/ThinkIAStudio) |
-| Original post | 71k views · 348 likes · 27 reposts · 84 bookmarks · 2 replies (as of 2026-12-28) |
+| Original post | 76k views · 359 likes · 27 reposts · 91 bookmarks · 2 replies (as of 2026-12-29) |
 
 ## Output
 
