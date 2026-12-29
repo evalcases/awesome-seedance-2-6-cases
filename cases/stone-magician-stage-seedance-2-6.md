@@ -9,7 +9,7 @@ A stage magic trick in which a magician turns a woman into a statue, smashes it,
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@0xForem](https://x.com/0xForem) |
-| Original post | 40k views · 15 likes · 2 reposts · 7 bookmarks · 1 replies (as of 2026-12-28) |
+| Original post | 40k views · 15 likes · 2 reposts · 7 bookmarks · 1 replies (as of 2026-12-29) |
 
 ## Output
 
