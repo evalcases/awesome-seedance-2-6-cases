@@ -9,7 +9,7 @@ A short outdoor sequence built around a punch and a flying cardboard box, made w
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@AndyMarlowg](https://x.com/AndyMarlowg) |
-| Original post | 26k views · 236 likes · 25 reposts · 184 bookmarks · 3 replies (as of 2026-12-28) |
+| Original post | 26k views · 233 likes · 22 reposts · 183 bookmarks · 3 replies (as of 2026-12-29) |
 
 ## Output
 

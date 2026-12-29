@@ -9,7 +9,7 @@ A stylized western street scene with exaggerated faces and a creature, made with
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@AngryTomtweets](https://x.com/AngryTomtweets) |
-| Original post | 15k views · 37 likes · 5 reposts · 13 bookmarks · 20 replies (as of 2026-12-28) |
+| Original post | 16k views · 41 likes · 4 reposts · 13 bookmarks · 23 replies (as of 2026-12-29) |
 
 ## Output
 
