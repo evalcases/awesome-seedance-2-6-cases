@@ -9,7 +9,7 @@ A side-by-side workshop fight shows a man striking a brass robot, with Seedance 
 | Models | [Seedance 2.6](../README.md) vs [Kling 4.5 Preview](https://github.com/evalcases/awesome-kling-4-5-preview-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Isonwardster](https://x.com/Isonwardster) |
-| Original post | 122k views · 103 likes · 6 reposts · 26 bookmarks · 5 replies (as of 2026-12-28) |
+| Original post | 139k views · 103 likes · 16 reposts · 26 bookmarks · 5 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 
