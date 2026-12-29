@@ -9,7 +9,7 @@ An animation of a large red moon over a night city, made with Seedance 2.6 on Dr
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@john_my07](https://x.com/john_my07) |
-| Original post | 24k views · 135 likes · 29 reposts · 80 bookmarks · 31 replies (as of 2026-12-28) |
+| Original post | 24k views · 133 likes · 29 reposts · 78 bookmarks · 31 replies (as of 2026-12-29) |
 
 ## Output
 
