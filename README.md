@@ -21,7 +21,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take** — Seedance 2.6 · video-action · [View & copy prompt](https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6)
 - **[Full prompt included] Cat Catches a Fish for a Girl Fishing by a River** — Seedance 2.6 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/cat-catches-fish-for-fishing-girl-seedance-2-6)
 
-## Cases (63)
+## Cases (64)
 
 <table>
 <tr>
@@ -112,9 +112,10 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seedance-2-6-balloon-seesaw-pool-challenge"><img src="assets/thumbs/seedance-2-6-balloon-seesaw-pool-challenge.jpg" width="200" alt="Balloon Seesaw Challenge Above a Swimming Pool"></a><br><a href="cases/seedance-2-6-balloon-seesaw-pool-challenge.md">Balloon Seesaw Challenge Above a Swimming Pool</a> · 👍 39</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/last-bell-fight-seedance-kling"><img src="assets/thumbs/last-bell-fight-seedance-kling.jpg" width="200" alt="The Last Bell: A Fighter Wins, Then Rings the Bell"></a><br><a href="cases/last-bell-fight-seedance-kling.md">The Last Bell: A Fighter Wins, Then Rings the Bell</a> · 👍 64</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/western-pause-test-seedance"><img src="assets/thumbs/western-pause-test-seedance.jpg" width="200" alt="Western Street Scene Made to Survive a Pause"></a><br><a href="cases/western-pause-test-seedance.md">Western Street Scene Made to Survive a Pause</a> · 👍 37</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cheetah-at-butcher-shop-seedance-2-6"><img src="assets/thumbs/cheetah-at-butcher-shop-seedance-2-6.jpg" width="200" alt="Cheetah Waits Outside a Butcher Shop"></a><br><a href="cases/cheetah-at-butcher-shop-seedance-2-6.md">Cheetah Waits Outside a Butcher Shop</a> · 👍 24</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/new-year-clockwork-tower-restart"><img src="assets/thumbs/new-year-clockwork-tower-restart.jpg" width="200" alt="Steampunk Heroine Restarts a Stopped New Year Clock"></a><br><a href="cases/new-year-clockwork-tower-restart.md">Steampunk Heroine Restarts a Stopped New Year Clock</a> · 👍 60</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cheetah-at-butcher-shop-seedance-2-6"><img src="assets/thumbs/cheetah-at-butcher-shop-seedance-2-6.jpg" width="200" alt="Cheetah Waits Outside a Butcher Shop"></a><br><a href="cases/cheetah-at-butcher-shop-seedance-2-6.md">Cheetah Waits Outside a Butcher Shop</a> · 👍 24</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cybertruck-strapped-upside-down-seedance-2-6"><img src="assets/thumbs/cybertruck-strapped-upside-down-seedance-2-6.jpg" width="200" alt="Cybertruck Strapped Upside Down on a Hatchback"></a><br><a href="cases/cybertruck-strapped-upside-down-seedance-2-6.md">Cybertruck Strapped Upside Down on a Hatchback</a> · 👍 20</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stone-magician-stage-seedance-2-6"><img src="assets/thumbs/stone-magician-stage-seedance-2-6.jpg" width="200" alt="Magician Turns a Woman to Stone on Stage"></a><br><a href="cases/stone-magician-stage-seedance-2-6.md">Magician Turns a Woman to Stone on Stage</a> · 👍 15</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rail-board-over-freeway-seedance-2-6"><img src="assets/thumbs/rail-board-over-freeway-seedance-2-6.jpg" width="200" alt="Man Rides a Rail Board over a Packed Freeway"></a><br><a href="cases/rail-board-over-freeway-seedance-2-6.md">Man Rides a Rail Board over a Packed Freeway</a> · 👍 14</td>
