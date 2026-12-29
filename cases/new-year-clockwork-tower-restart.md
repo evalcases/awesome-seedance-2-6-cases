@@ -9,7 +9,7 @@ A short film in which a cat-eared heroine kicks the gears of a stopped clock tow
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@szounft](https://x.com/szounft) |
-| Original post | 2.7k views · 60 likes · 1 reposts · 0 bookmarks · 1 replies (as of 2026-12-28) |
+| Original post | 3.3k views · 60 likes · 1 reposts · 0 bookmarks · 1 replies (as of 2026-12-29) |
 
 ## Output
 
