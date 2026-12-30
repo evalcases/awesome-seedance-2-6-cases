@@ -9,7 +9,7 @@ An animated episode follows a lion protecting a lamb during a snowstorm.
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Ismailao4](https://x.com/Ismailao4) |
-| Original post | 37k views · 2.3k likes · 252 reposts · 1k bookmarks · 62 replies (as of 2026-12-29) |
+| Original post | 107k views · 6.1k likes · 700 reposts · 2.6k bookmarks · 139 replies (as of 2026-12-30) |
 
 ## Output
 
