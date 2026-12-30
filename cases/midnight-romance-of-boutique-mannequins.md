@@ -9,7 +9,7 @@ Two mannequins come to life for a midnight dance to vintage jazz after a boutiqu
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@sophiaparkerr_](https://x.com/sophiaparkerr_) |
-| Original post | 13k views · 103 likes · 3 reposts · 0 bookmarks · 19 replies (as of 2026-12-29) |
+| Original post | 20k views · 205 likes · 12 reposts · 2 bookmarks · 42 replies (as of 2026-12-30) |
 
 ## Output
 

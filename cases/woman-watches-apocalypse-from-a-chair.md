@@ -9,7 +9,7 @@ While everyone else runs from the end of the world, a woman sits on a chair amon
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@zachkry_](https://x.com/zachkry_) |
-| Original post | 6.7k views · 98 likes · 4 reposts · 0 bookmarks · 12 replies (as of 2026-12-29) |
+| Original post | 25k views · 217 likes · 25 reposts · 2 bookmarks · 31 replies (as of 2026-12-30) |
 
 ## Output
 
