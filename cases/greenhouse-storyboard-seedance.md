@@ -9,7 +9,7 @@ A cinematic sequence starts in a glass greenhouse and moves into a fight with a 
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@CodeByPoonam](https://x.com/CodeByPoonam) |
-| Original post | 31k views · 170 likes · 106 reposts · 83 bookmarks · 119 replies (as of 2026-12-29) |
+| Original post | 31k views · 169 likes · 104 reposts · 81 bookmarks · 120 replies (as of 2026-12-30) |
 
 ## Output
 

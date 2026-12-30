@@ -9,7 +9,7 @@ Two competitors balance on a seesaw high above a swimming pool and pop each othe
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@BeyondScaleX](https://x.com/BeyondScaleX) |
-| Original post | 817k views · 194 likes · 13 reposts · 71 bookmarks · 12 replies (as of 2026-12-29) |
+| Original post | 1.1M views · 304 likes · 19 reposts · 108 bookmarks · 12 replies (as of 2026-12-30) |
 
 ## Output
 
