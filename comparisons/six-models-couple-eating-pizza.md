@@ -9,7 +9,7 @@ Six video models generate realistic scenes of a couple eating pizza on a couch u
 | Models | [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [Seedance 2.6](../README.md) vs [MAGI-2](https://github.com/evalcases/awesome-magi-2-cases) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Muse Video 2](https://github.com/evalcases/awesome-muse-video-2-cases) vs [Kling 4.5 Preview](https://github.com/evalcases/awesome-kling-4-5-preview-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@zondaxx](https://x.com/zondaxx) |
-| Original post | 5.5k views · 91 likes · 14 reposts · 11 bookmarks · 74 replies (as of 2026-12-30) |
+| Original post | 5.9k views · 92 likes · 14 reposts · 13 bookmarks · 75 replies (as of 2026-12-30) |
 
 ## Side-by-side output
 
