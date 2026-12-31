@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take** — Seedance 2.6 · video-action · [View & copy prompt](https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6)
 - **[Full prompt included] Cat Catches a Fish for a Girl Fishing by a River** — Seedance 2.6 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/cat-catches-fish-for-fishing-girl-seedance-2-6)
 
-## Cases (78)
+## Cases (79)
 
 <table>
 <tr>
@@ -137,10 +137,11 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/last-bell-fight-seedance-kling"><img src="assets/thumbs/last-bell-fight-seedance-kling.jpg" width="200" alt="The Last Bell: A Fighter Wins, Then Rings the Bell"></a><br><a href="cases/last-bell-fight-seedance-kling.md">The Last Bell: A Fighter Wins, Then Rings the Bell</a> · 👍 64</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/new-year-clockwork-tower-restart"><img src="assets/thumbs/new-year-clockwork-tower-restart.jpg" width="200" alt="Steampunk Heroine Restarts a Stopped New Year Clock"></a><br><a href="cases/new-year-clockwork-tower-restart.md">Steampunk Heroine Restarts a Stopped New Year Clock</a> · 👍 60</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/red-coated-woman-encounters-ghost-in-elevator"><img src="assets/thumbs/red-coated-woman-encounters-ghost-in-elevator.jpg" width="200" alt="Woman in Red Encounters a Ghostly Girl in an Elevator"></a><br><a href="cases/red-coated-woman-encounters-ghost-in-elevator.md">Woman in Red Encounters a Ghostly Girl in an Elevator</a> · 👍 39<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cybertruck-strapped-upside-down-seedance-2-6"><img src="assets/thumbs/cybertruck-strapped-upside-down-seedance-2-6.jpg" width="200" alt="Cybertruck Strapped Upside Down on a Hatchback"></a><br><a href="cases/cybertruck-strapped-upside-down-seedance-2-6.md">Cybertruck Strapped Upside Down on a Hatchback</a> · 👍 20</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/remote-control-pauses-real-life-living-room"><img src="assets/thumbs/remote-control-pauses-real-life-living-room.jpg" width="200" alt="Remote Control Pauses and Rewinds a Living Room"></a><br><a href="cases/remote-control-pauses-real-life-living-room.md">Remote Control Pauses and Rewinds a Living Room</a> · 👍 21</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/remote-control-pauses-real-life-living-room"><img src="assets/thumbs/remote-control-pauses-real-life-living-room.jpg" width="200" alt="Remote Control Pauses and Rewinds a Living Room"></a><br><a href="cases/remote-control-pauses-real-life-living-room.md">Remote Control Pauses and Rewinds a Living Room</a> · 👍 21</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stone-magician-stage-seedance-2-6"><img src="assets/thumbs/stone-magician-stage-seedance-2-6.jpg" width="200" alt="Magician Turns a Woman to Stone on Stage"></a><br><a href="cases/stone-magician-stage-seedance-2-6.md">Magician Turns a Woman to Stone on Stage</a> · 👍 15</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rail-board-over-freeway-seedance-2-6"><img src="assets/thumbs/rail-board-over-freeway-seedance-2-6.jpg" width="200" alt="Man Rides a Rail Board over a Packed Freeway"></a><br><a href="cases/rail-board-over-freeway-seedance-2-6.md">Man Rides a Rail Board over a Packed Freeway</a> · 👍 14</td>
 </tr>
