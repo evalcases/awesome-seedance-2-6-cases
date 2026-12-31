@@ -9,7 +9,7 @@ A 42-second dreamcore/poolrooms video generated with Seedance 2.6 depicting a jo
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@unknowndepthstv](https://x.com/unknowndepthstv) |
-| Original post | 7.1k views · 356 likes · 29 reposts · 69 bookmarks · 0 replies (as of 2026-12-30) |
+| Original post | 7.2k views · 360 likes · 29 reposts · 69 bookmarks · 0 replies (as of 2026-12-31) |
 
 ## Output
 
