@@ -9,7 +9,7 @@ A white-haired swordswoman battles a flaming demon amid the ruins of a dark fort
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@azed_ai](https://x.com/azed_ai) |
-| Original post | 9.5k views · 175 likes · 21 reposts · 17 bookmarks · 52 replies (as of 2026-12-30) |
+| Original post | 10k views · 184 likes · 22 reposts · 19 bookmarks · 57 replies (as of 2026-12-31) |
 
 ## Output
 

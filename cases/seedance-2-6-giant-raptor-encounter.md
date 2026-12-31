@@ -9,7 +9,7 @@ A giant raptor encounter in a dark forest, generated with Seedance 2.6.
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@CarbonDHeat](https://x.com/CarbonDHeat) |
-| Original post | 9.6k views · 239 likes · 17 reposts · 130 bookmarks · 6 replies (as of 2026-12-30) |
+| Original post | 11k views · 252 likes · 19 reposts · 141 bookmarks · 7 replies (as of 2026-12-31) |
 
 ## Output
 

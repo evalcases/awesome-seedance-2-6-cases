@@ -9,7 +9,7 @@ Crowds flee through city streets as a giant kaiju appears amid damaged buildings
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticIsabel](https://x.com/SarcasticIsabel) |
-| Original post | 5k views · 272 likes · 35 reposts · 156 bookmarks · 7 replies (as of 2026-12-30) |
+| Original post | 63k views · 820 likes · 83 reposts · 414 bookmarks · 17 replies (as of 2026-12-31) |
 
 ## Output
 
