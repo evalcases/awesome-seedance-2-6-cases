@@ -9,7 +9,7 @@ A faux old-footage clip of a dinosaur lying in a zoo enclosure, captioned as the
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@lucataco](https://x.com/lucataco) |
-| Original post | 69k views · 361 likes · 25 reposts · 99 bookmarks · 16 replies (as of 2026-12-30) |
+| Original post | 70k views · 364 likes · 25 reposts · 102 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Output
 
