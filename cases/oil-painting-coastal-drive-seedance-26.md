@@ -9,7 +9,7 @@ A 15-second drive along a coastal town rendered like a living oil painting, made
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@Kyrofilm](https://x.com/Kyrofilm) |
-| Original post | 23k views · 161 likes · 3 reposts · 0 bookmarks · 46 replies (as of 2026-12-30) |
+| Original post | 23k views · 161 likes · 3 reposts · 0 bookmarks · 46 replies (as of 2026-12-31) |
 
 ## Output
 
