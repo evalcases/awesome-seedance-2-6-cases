@@ -9,7 +9,7 @@ A farmer defends a cherry orchard from attacking birds and animals in a live-act
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Miatech0](https://x.com/Miatech0) |
-| Original post | 17k views · 252 likes · 62 reposts · 0 bookmarks · 27 replies (as of 2026-12-30) |
+| Original post | 30k views · 267 likes · 64 reposts · 0 bookmarks · 34 replies (as of 2026-12-31) |
 
 ## Output
 

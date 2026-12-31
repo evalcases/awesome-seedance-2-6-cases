@@ -9,7 +9,7 @@ A game-like live-action fight unfolds around and inside the bed of a red pickup 
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@iam_chonchol](https://x.com/iam_chonchol) |
-| Original post | 36k views · 200 likes · 80 reposts · 50 bookmarks · 22 replies (as of 2026-12-30) |
+| Original post | 37k views · 200 likes · 78 reposts · 49 bookmarks · 22 replies (as of 2026-12-31) |
 
 ## Output
 

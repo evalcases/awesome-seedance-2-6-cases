@@ -9,7 +9,7 @@ A night scene of prehistoric-looking riders and dinosaurs moving through a moder
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@CarbonDHeat](https://x.com/CarbonDHeat) |
-| Original post | 5.1k views · 210 likes · 11 reposts · 115 bookmarks · 2 replies (as of 2026-12-30) |
+| Original post | 23k views · 774 likes · 50 reposts · 447 bookmarks · 10 replies (as of 2026-12-31) |
 
 ## Prompt
 

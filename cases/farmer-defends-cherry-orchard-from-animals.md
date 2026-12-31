@@ -9,7 +9,7 @@ A live-action-style tower defense scene follows a farmer protecting cherry trees
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Amaliarenzy](https://x.com/Amaliarenzy) |
-| Original post | 108k views · 226 likes · 129 reposts · 0 bookmarks · 9 replies (as of 2026-12-30) |
+| Original post | 118k views · 226 likes · 129 reposts · 0 bookmarks · 9 replies (as of 2026-12-31) |
 
 ## Output
 
