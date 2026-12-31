@@ -9,7 +9,7 @@ Side-by-side Seedance 2.6 Flash and Seedance 2.6 clips of the same living-room m
 | Models | [Seedance 2.6 Flash](https://www.evalcases.com/models/seedance-2-6-flash) vs [Seedance 2.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@YourAlphaMom](https://x.com/YourAlphaMom) |
-| Original post | 89k views · 105 likes · 10 reposts · 100 bookmarks · 15 replies (as of 2026-12-30) |
+| Original post | 94k views · 107 likes · 9 reposts · 105 bookmarks · 15 replies (as of 2026-12-31) |
 
 ## Prompt
 
