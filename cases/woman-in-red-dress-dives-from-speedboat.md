@@ -9,7 +9,7 @@ A pink-haired woman poses at the bow of a speedboat in a sunny harbor, then jump
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@federicountry](https://x.com/federicountry) |
-| Original post | 11k views · 7 likes · 0 reposts · 5 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 125k views · 54 likes · 1 reposts · 12 bookmarks · 2 replies (as of 2026-12-31) |
 
 ## Output
 
