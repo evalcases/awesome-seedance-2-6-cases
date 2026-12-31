@@ -9,7 +9,7 @@ Two men compete in an outdoor street dance battle surrounded by a crowd.
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@alphafox](https://x.com/alphafox) |
-| Original post | 9.4k views · 75 likes · 13 reposts · 2 bookmarks · 4 replies (as of 2026-12-30) |
+| Original post | 19k views · 116 likes · 18 reposts · 2 bookmarks · 4 replies (as of 2026-12-31) |
 
 ## Output
 
