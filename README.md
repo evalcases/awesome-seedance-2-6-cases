@@ -146,7 +146,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (26)
+## Comparisons (27)
 
 Seedance 2.6 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -190,6 +190,7 @@ Seedance 2.6 side by side with other models. Each comparison also appears in the
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/double-burger-seedance-2-6-vs-kling-4-5"><img src="assets/thumbs/double-burger-seedance-2-6-vs-kling-4-5.jpg" width="200" alt="Seedance 2.6 vs Kling 4.5 Coastal Village 30s Head-to-Head"></a><br><a href="comparisons/double-burger-seedance-2-6-vs-kling-4-5.md">Seedance 2.6 vs Kling 4.5 Coastal Village 30s Head-to-Head</a> · 👍 33</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-market-letter-seedance-lineup-comparison"><img src="assets/thumbs/christmas-market-letter-seedance-lineup-comparison.jpg" width="200" alt="Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/christmas-market-letter-seedance-lineup-comparison.md">Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 17</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/two-models-cinematic-seaside-train-station"><img src="assets/thumbs/two-models-cinematic-seaside-train-station.jpg" width="200" alt="Two Video Models Render a Seaside Train Station"></a><br><a href="comparisons/two-models-cinematic-seaside-train-station.md">Two Video Models Render a Seaside Train Station</a> · 👍 15</td>
 </tr>
 </table>
 
