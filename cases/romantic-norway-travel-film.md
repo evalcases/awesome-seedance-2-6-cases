@@ -9,7 +9,7 @@ A couple explores Norwegian campsites, fjords, wildflower meadows and beaches be
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AIwithSynthia](https://x.com/AIwithSynthia) |
-| Original post | 9.1k views · 213 likes · 18 reposts · 1 bookmarks · 30 replies (as of 2026-12-30) |
+| Original post | 32k views · 270 likes · 30 reposts · 1 bookmarks · 41 replies (as of 2026-12-31) |
 
 ## Prompt
 
