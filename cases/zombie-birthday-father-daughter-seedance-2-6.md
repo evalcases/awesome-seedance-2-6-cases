@@ -9,7 +9,7 @@ A girl waits at her birthday party, but only zombies keep showing up, so her dad
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@beatjurny](https://x.com/beatjurny) |
-| Original post | 24k views · 134 likes · 24 reposts · 46 bookmarks · 6 replies (as of 2026-12-30) |
+| Original post | 24k views · 134 likes · 24 reposts · 46 bookmarks · 6 replies (as of 2026-12-31) |
 
 ## Output
 
