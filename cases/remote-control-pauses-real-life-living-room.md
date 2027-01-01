@@ -9,7 +9,7 @@ A man uses a video remote to pause, rewind, and fast-forward the chaotic scene i
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@MiguelMaestroIA](https://x.com/MiguelMaestroIA) |
-| Original post | 65k views · 21 likes · 11 reposts · 7 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 65k views · 21 likes · 4 reposts · 7 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

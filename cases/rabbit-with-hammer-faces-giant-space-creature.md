@@ -9,7 +9,7 @@ A short film based on a childhood toy battle follows a rabbit confronting a gian
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@heyrobinai](https://x.com/heyrobinai) |
-| Original post | 52k views · 415 likes · 0 reposts · 351 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 52k views · 446 likes · 0 reposts · 369 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A timed live-action-style challenge shows a character carrying a leaf blower thr
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@iam_chonchol](https://x.com/iam_chonchol) |
-| Original post | 34k views · 208 likes · 80 reposts · 60 bookmarks · 19 replies (as of 2026-12-31) |
+| Original post | 35k views · 206 likes · 80 reposts · 59 bookmarks · 19 replies (as of 2027-01-01) |
 
 ## Output
 
