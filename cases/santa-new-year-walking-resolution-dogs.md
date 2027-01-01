@@ -9,7 +9,7 @@ Santa announces a New Year's resolution to walk more and ends up being pulled al
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@maren_arc](https://x.com/maren_arc) |
-| Original post | 13k views · 35 likes · 5 reposts · 13 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 14k views · 35 likes · 5 reposts · 13 bookmarks · 13 replies (as of 2027-01-01) |
 
 ## Output
 

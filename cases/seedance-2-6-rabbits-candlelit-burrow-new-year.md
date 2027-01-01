@@ -9,7 +9,7 @@ Illustrated animation of rabbits in a candlelit burrow, posted as a Happy New Ye
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Ismailao4](https://x.com/Ismailao4) |
-| Original post | 119k views · 3.2k likes · 345 reposts · 954 bookmarks · 28 replies (as of 2026-12-31) |
+| Original post | 129k views · 3.4k likes · 356 reposts · 1k bookmarks · 29 replies (as of 2027-01-01) |
 
 ## Output
 

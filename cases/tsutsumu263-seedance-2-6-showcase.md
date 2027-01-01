@@ -9,7 +9,7 @@ A 15-second photorealistic Seedance 2.6 short showing a stunned pedestrian encou
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@tsutsumu263](https://x.com/tsutsumu263) |
-| Original post | 70k views · 785 likes · 52 reposts · 374 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 71k views · 790 likes · 53 reposts · 378 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 

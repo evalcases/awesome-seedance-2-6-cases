@@ -9,7 +9,7 @@ A 30-second drama set at a formal New Year's Eve party, built around a secret an
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@whoisnilo](https://x.com/whoisnilo) |
-| Original post | 13k views · 32 likes · 6 reposts · 14 bookmarks · 9 replies (as of 2026-12-31) |
+| Original post | 13k views · 32 likes · 6 reposts · 14 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Output
 

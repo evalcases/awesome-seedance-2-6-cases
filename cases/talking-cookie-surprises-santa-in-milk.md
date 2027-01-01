@@ -9,7 +9,7 @@ A cookie interrupts Santa just before he dunks it, then performs a double flip i
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@senn_official](https://x.com/senn_official) |
-| Original post | 13k views · 35 likes · 5 reposts · 14 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 13k views · 35 likes · 5 reposts · 14 bookmarks · 13 replies (as of 2027-01-01) |
 
 ## Output
 

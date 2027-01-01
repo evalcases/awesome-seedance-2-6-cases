@@ -9,7 +9,7 @@ Two aliens in silver suits fight inside a grocery store, with shopping carts and
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@razaaitech](https://x.com/razaaitech) |
-| Original post | 42k views · 319 likes · 106 reposts · 3 bookmarks · 44 replies (as of 2026-12-31) |
+| Original post | 42k views · 323 likes · 107 reposts · 3 bookmarks · 48 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Santa takes his golden retriever to Times Square to watch the New Year's Eve bal
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@bastianxbt](https://x.com/bastianxbt) |
-| Original post | 14k views · 36 likes · 5 reposts · 17 bookmarks · 13 replies (as of 2026-12-31) |
+| Original post | 14k views · 37 likes · 5 reposts · 18 bookmarks · 16 replies (as of 2027-01-01) |
 
 ## Output
 

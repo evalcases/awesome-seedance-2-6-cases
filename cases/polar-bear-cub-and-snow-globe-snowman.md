@@ -9,7 +9,7 @@ A polar bear cub laughs at a snowman inside a snow globe, with the snowman waiti
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@raizen0x](https://x.com/raizen0x) |
-| Original post | 13k views · 33 likes · 4 reposts · 16 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 13k views · 33 likes · 4 reposts · 16 bookmarks · 12 replies (as of 2027-01-01) |
 
 ## Output
 
