@@ -9,7 +9,7 @@ A cheetah waits outside a butcher shop while the butcher carries a tray to the d
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Biohack_AI](https://x.com/Biohack_AI) |
-| Original post | 106k views · 53 likes · 4 reposts · 21 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 109k views · 61 likes · 4 reposts · 22 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 

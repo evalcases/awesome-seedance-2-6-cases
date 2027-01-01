@@ -9,7 +9,7 @@ A stacked comparison of fight frames, with Seedance 2.6 on top and Kling 4.5 bel
 | Models | [Seedance 2.6](../README.md) vs [Kling 4.5 Preview](https://github.com/evalcases/awesome-kling-4-5-preview-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@DaCryptoTycoon](https://x.com/DaCryptoTycoon) |
-| Original post | 29k views · 74 likes · 71 reposts · 0 bookmarks · 13 replies (as of 2026-12-31) |
+| Original post | 29k views · 73 likes · 71 reposts · 1 bookmarks · 13 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
