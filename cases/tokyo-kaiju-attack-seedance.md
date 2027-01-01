@@ -9,7 +9,7 @@ A giant kaiju turns Tokyo into a nightmare, generated with Seedance 2.6.
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@xmliisu](https://x.com/xmliisu) |
-| Original post | 448k views · 4.9k likes · 507 reposts · 2.1k bookmarks · 41 replies (as of 2026-12-31) |
+| Original post | 564k views · 5k likes · 512 reposts · 2.1k bookmarks · 41 replies (as of 2027-01-01) |
 
 ## Output
 
