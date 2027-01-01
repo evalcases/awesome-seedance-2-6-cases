@@ -9,7 +9,7 @@ A dragon flies over the ocean, dives toward the waves, passes leaping dolphins a
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@visualsbyAyra](https://x.com/visualsbyAyra) |
-| Original post | 57k views · 317 likes · 6 reposts · 2 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 57k views · 135 likes · 6 reposts · 2 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

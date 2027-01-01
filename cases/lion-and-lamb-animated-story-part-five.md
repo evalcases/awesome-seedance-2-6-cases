@@ -9,7 +9,7 @@ The fifth part of an animated story about a lion and a lamb, set in a snowy land
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Ismailao4](https://x.com/Ismailao4) |
-| Original post | 7.9k views · 433 likes · 50 reposts · 238 bookmarks · 11 replies (as of 2026-12-31) |
+| Original post | 109k views · 4.9k likes · 559 reposts · 2.2k bookmarks · 72 replies (as of 2027-01-01) |
 
 ## Output
 

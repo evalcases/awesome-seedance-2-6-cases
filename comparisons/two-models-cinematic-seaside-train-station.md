@@ -9,7 +9,7 @@ Muse Video 2 and Seedance 2.6 render the same Japanese cinematic scene of a youn
 | Models | [Muse Video 2](https://github.com/evalcases/awesome-muse-video-2-cases) vs [Seedance 2.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@fotor_com](https://x.com/fotor_com) |
-| Original post | 55k views · 30 likes · 0 reposts · 4 bookmarks · 17 replies (as of 2026-12-31) |
+| Original post | 55k views · 30 likes · 0 reposts · 4 bookmarks · 17 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
