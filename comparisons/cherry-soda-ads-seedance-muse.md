@@ -9,7 +9,7 @@ Two video models animate the same product photo into side-by-side cherry soda co
 | Models | [Seedance 2.6](../README.md) vs [Muse Video 2](https://github.com/evalcases/awesome-muse-video-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@qwertyu_alex](https://x.com/qwertyu_alex) |
-| Original post | 7.8k views · 65 likes · 5 reposts · 49 bookmarks · 15 replies (as of 2026-12-31) |
+| Original post | 7.9k views · 65 likes · 5 reposts · 49 bookmarks · 15 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

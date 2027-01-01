@@ -9,7 +9,7 @@ A man leans in closely toward a woman in a short, playful romantic scene.
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Jenny_MommaLion](https://x.com/Jenny_MommaLion) |
-| Original post | 3.9k views · 49 likes · 6 reposts · 33 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 44k views · 259 likes · 16 reposts · 110 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ The first part of an animated story about a wolf and a lamb.
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Ismailao4](https://x.com/Ismailao4) |
-| Original post | 7.2k views · 158 likes · 23 reposts · 70 bookmarks · 6 replies (as of 2026-12-31) |
+| Original post | 30k views · 755 likes · 109 reposts · 287 bookmarks · 12 replies (as of 2027-01-01) |
 
 ## Output
 
