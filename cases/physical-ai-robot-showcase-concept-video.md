@@ -9,7 +9,7 @@ A 60-second realistic concept video of a public physical-AI robot showroom in Ja
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@masahirochaen](https://x.com/masahirochaen) |
-| Original post | 12k views · 70 likes · 9 reposts · 11 bookmarks · 6 replies (as of 2026-12-31) |
+| Original post | 12k views · 70 likes · 9 reposts · 11 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 
