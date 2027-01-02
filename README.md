@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Christmas Travel Vlog at Tokyo Station** — Seedance 2.6 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/tokyo-christmas-travel-vlog-seedance)
 - **[Full prompt included] Woman in a Suit Fights an Assassin in a Parking Garage in One Long Take** — Seedance 2.6 · video-action · [View & copy prompt](https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6)
 
-## Cases (91)
+## Cases (92)
 
 <table>
 <tr>
@@ -162,6 +162,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/remote-control-pauses-real-life-living-room"><img src="assets/thumbs/remote-control-pauses-real-life-living-room.jpg" width="200" alt="Remote Control Pauses and Rewinds a Living Room"></a><br><a href="cases/remote-control-pauses-real-life-living-room.md">Remote Control Pauses and Rewinds a Living Room</a> · 👍 21</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stone-magician-stage-seedance-2-6"><img src="assets/thumbs/stone-magician-stage-seedance-2-6.jpg" width="200" alt="Magician Turns a Woman to Stone on Stage"></a><br><a href="cases/stone-magician-stage-seedance-2-6.md">Magician Turns a Woman to Stone on Stage</a> · 👍 15</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rail-board-over-freeway-seedance-2-6"><img src="assets/thumbs/rail-board-over-freeway-seedance-2-6.jpg" width="200" alt="Man Rides a Rail Board over a Packed Freeway"></a><br><a href="cases/rail-board-over-freeway-seedance-2-6.md">Man Rides a Rail Board over a Packed Freeway</a> · 👍 14</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hydraulic-press-squeezes-pistachio-oil"><img src="assets/thumbs/hydraulic-press-squeezes-pistachio-oil.jpg" width="200" alt="Hydraulic Press Crushing Pistachios Into Oil"></a><br><a href="cases/hydraulic-press-squeezes-pistachio-oil.md">Hydraulic Press Crushing Pistachios Into Oil</a> · 👍 1<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
