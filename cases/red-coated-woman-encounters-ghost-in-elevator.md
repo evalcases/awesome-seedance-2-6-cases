@@ -9,7 +9,7 @@ A woman flees an old apartment elevator after encountering a supernatural little
 | Model | [Seedance 2.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AIwithkhan](https://x.com/AIwithkhan) |
-| Original post | 19k views · 133 likes · 24 reposts · 11 bookmarks · 37 replies (as of 2027-01-01) |
+| Original post | 19k views · 142 likes · 25 reposts · 16 bookmarks · 40 replies (as of 2027-01-02) |
 
 ## Prompt
 
